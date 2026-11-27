@@ -127,3 +127,31 @@ Key Learning Outcomes
 Through this assessment, I strengthened my understanding of SQL string manipulation, date calculations, conditional aggregation, mathematical operations and data modification.
 
 I also gained more practical experience applying SQL to business-related scenarios.
+
+*Week 5 SQL Assessment – Working with Multiple Tables*
+
+Project Overview
+
+This project focuses on using SQL to retrieve, combine, and analyse data from multiple related tables.
+
+Concepts Practised
+
+- INNER JOIN and LEFT JOIN
+- Subqueries
+- Common Table Expressions (CTEs)
+- GROUP BY and HAVING
+- Aggregate functions
+- Self-JOINs
+- COALESCE
+
+Key Learning Outcomes
+
+- Combining data from multiple tables.
+- Analysing employee, customer, sales, and product data.
+- Comparing departmental performance.
+- Identifying business insights using SQL.
+
+Tools Used
+
+- SQL
+- SQL Database Environment
